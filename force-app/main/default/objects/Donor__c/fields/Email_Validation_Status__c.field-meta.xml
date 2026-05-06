@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Email_Validation_Status__c</fullName>
+    <label>Email Validation Status</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Deliverable</fullName>
+                <default>false</default>
+                <label>Deliverable</label>
+            </value>
+            <value>
+                <fullName>Undeliverable</fullName>
+                <default>false</default>
+                <label>Undeliverable</label>
+            </value>
+            <value>
+                <fullName>Disposable</fullName>
+                <default>false</default>
+                <label>Disposable</label>
+            </value>
+            <value>
+                <fullName>Pending</fullName>
+                <default>false</default>
+                <label>Pending</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
